@@ -30,7 +30,7 @@ Slop level: light.
 - Motion: colour changes on hover, a 0.98 press on buttons, nothing else
 
 screenshot-2: Solicitor profile page (Margaret Garside)
-screenshot-3: Case results page with the sample notice and area filter
+screenshot-3: Case results page: the sample notice, area filter and results table
 
 ## UK edition (17 December 2026)
 
