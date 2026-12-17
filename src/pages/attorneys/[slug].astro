@@ -1,6 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
-import { attorneys, areaName, sectionNumber, type Attorney } from "../../data/site";
+import { site, attorneys, areaName, sectionNumber, type Attorney } from "../../data/site";
 
 export function getStaticPaths() {
   return attorneys.map((p) => ({ params: { slug: p.slug }, props: { person: p } }));
@@ -10,7 +10,7 @@ const { person: p } = Astro.props as { person: Attorney };
 const tel = p.phone.replace(/[^\d+]/g, "");
 ---
 
-<Base title={p.name} description={`${p.name}, ${p.role.toLowerCase()} at Whitcombe & Vale LLP. ${p.summary}`}>
+<Base title={p.name} description={`${p.name}, ${p.role.toLowerCase()} at ${site.legalName}. ${p.summary}`}>
   <div class="wrap profile">
     <aside class="card">
       <div class="portrait" role="img" aria-label={`Portrait placeholder for ${p.name}`}>
@@ -30,7 +30,7 @@ const tel = p.phone.replace(/[^\d+]/g, "");
     </aside>
 
     <article>
-      <p class="kicker"><a href="/attorneys">Attorneys</a></p>
+      <p class="kicker"><a href="/attorneys">Our solicitors</a></p>
       <h1>{p.name}</h1>
       <p class="role">{p.role}</p>
       <p class="summary">{p.summary}</p>
@@ -57,7 +57,7 @@ const tel = p.phone.replace(/[^\d+]/g, "");
           <ul>{p.education.map((e) => <li>{e}</li>)}</ul>
         </section>
         <section>
-          <h2>Bar admissions</h2>
+          <h2>Admission</h2>
           <ul>{p.admissions.map((e) => <li>{e}</li>)}</ul>
         </section>
         <section>

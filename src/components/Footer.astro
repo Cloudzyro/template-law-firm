@@ -36,7 +36,7 @@ const year = new Date().getFullYear();
             <br />
             {o.street}
             <br />
-            {o.city}, {o.region} {o.postal}
+            {o.city} {o.postal}
           </p>
         ))
       }
@@ -45,8 +45,7 @@ const year = new Date().getFullYear();
   <div class="wrap legal">
     <p>{site.disclaimer}</p>
     <p class="small">
-      &copy; {year}
-      {site.legalName}. <a href="/results">About our sample results</a>
+      &copy; {`${year} ${site.legalName}.`} <a href="/results">About our sample results</a>
       {site.social.map((s) => <> · <a href={s.url}>{s.label}</a></>)}
     </p>
   </div>

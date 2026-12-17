@@ -1,15 +1,15 @@
 ---
 import Base from "../../layouts/Base.astro";
-import { attorneys, areaName } from "../../data/site";
+import { site, attorneys, areaName } from "../../data/site";
 ---
 
-<Base title="Attorneys" description="Meet the attorneys of Whitcombe & Vale LLP.">
+<Base title="Our solicitors" description={`Meet the solicitors of ${site.legalName}.`}>
   <header class="page-head">
     <div class="wrap">
-      <p class="kicker">Attorneys</p>
+      <p class="kicker">Our solicitors</p>
       <h1>The people who will answer your call</h1>
       <p class="lede">
-        Every client works with a named attorney and paralegal from the first meeting to the last letter. Here's who
+        Every client works with a named solicitor and paralegal from the first meeting to the last letter. Here's who
         they are.
       </p>
     </div>

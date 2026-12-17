@@ -1,16 +1,16 @@
 ---
 import Base from "../layouts/Base.astro";
-import { results, practiceAreas, areaName, sectionNumber } from "../data/site";
+import { site, results, practiceAreas, areaName, sectionNumber } from "../data/site";
 
 const areasWithResults = practiceAreas.filter((a) => results.items.some((r) => r.area === a.slug));
 ---
 
-<Base title="Case results" description="Sample case results from Whitcombe & Vale LLP, with the context behind each one.">
+<Base title="Case results" description={`Sample case results from ${site.legalName}, with the context behind each one.`}>
   <header class="page-head">
     <div class="wrap">
       <p class="kicker">Case results</p>
       <h1>Results, and the work behind them</h1>
-      <p class="lede">A selection of verdicts, settlements and rulings across our practice areas.</p>
+      <p class="lede">A selection of judgments, settlements and rulings across our practice areas.</p>
     </div>
   </header>
 

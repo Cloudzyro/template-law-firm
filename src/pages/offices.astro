@@ -1,13 +1,13 @@
 ---
 import Base from "../layouts/Base.astro";
-import { offices } from "../data/site";
+import { site, offices } from "../data/site";
 ---
 
-<Base title="Offices" description="Whitcombe & Vale's offices in Hartwell and Cuyahoga Falls, with hours, parking and access.">
+<Base title="Offices" description={`${site.name}'s offices in ${offices.map((o) => o.name).join(" and ")}, with hours, parking and access.`}>
   <header class="page-head">
     <div class="wrap">
       <p class="kicker">Offices</p>
-      <h1>Two offices in Summit County</h1>
+      <h1>Two offices in West Yorkshire</h1>
       <p class="lede">
         Meet us in person at either office, or by phone or video if that's easier. Evening appointments are available on
         request.
@@ -27,7 +27,7 @@ import { offices } from "../data/site";
               <rect x="190" y="72" width="64" height="40" fill="#f6f5f1" stroke="#14213d" stroke-opacity=".5" />
               <rect x="214" y="96" width="16" height="16" fill="#7a2430" />
               <text x="190" y="64" font-family="Libre Franklin Variable, sans-serif" font-size="11" fill="#3f4a60">
-                {o.street.split(",")[0]}
+                {o.street}
               </text>
             </svg>
             <p class="label">{o.label}</p>
@@ -35,7 +35,7 @@ import { offices } from "../data/site";
             <address>
               {o.street}
               <br />
-              {o.city}, {o.region} {o.postal}
+              {o.city} {o.postal}
             </address>
             <p>
               <a href={`tel:${o.phone.replace(/[^\d+]/g, "")}`}>{o.phone}</a>

@@ -14,20 +14,24 @@ Slop level: light.
 
 ## Direction
 
-- Product: the website of a twelve-lawyer firm in Hartwell, Ohio, so people can see whether the firm handles their problem, read about the lawyer they'd work with and ask for a consultation
+- Product: the website of a twelve-solicitor firm in Leeds, so people can see whether the firm handles their problem, read about the solicitor they'd work with and ask for a consultation
 - Character: measured, exact, unhurried
 - World: a bound legal brief, its table of contents, paper stock and navy ink, an oxblood rule
-- Moments: the practice index in the hero, set like a contents page with dotted leaders; the attorney pull line with its oxblood rule
+- Moments: the practice index in the hero, set like a contents page with dotted leaders; the solicitor pull line with its oxblood rule
 - Signature: the section mark numbering (§ 1 to § 6) for practice areas, used in the index, practice pages, results and the footer only
 
 ## What changed
 
 - Spacing: inner pages start their first section 40 to 64px under the heading instead of 112px
-- Color: portrait placeholder is one flat sunk paper tone; oxblood only on the section marks, the pull line rule and focus
+- Colour: portrait placeholder is one flat sunk paper tone; oxblood only on the section marks, the pull line rule and focus
 - Copy: "1 attorney" singular; consistent results copy with a sample notice on the results page, practice pages and home
 - Type: Spectral 400 for headings and figures, Libre Franklin 400 and 500 for everything else, sentence case labels, tabular figures
 - Details: all money figures written out in full in one format; 4px radius on buttons, inputs and filters
-- Motion: color changes on hover, a 0.98 press on buttons, nothing else
+- Motion: colour changes on hover, a 0.98 press on buttons, nothing else
 
-screenshot-2: Attorney bio page (Margaret Whitcombe)
+screenshot-2: Solicitor profile page (Margaret Garside)
 screenshot-3: Case results page with the sample notice and area filter
+
+## UK edition (17 December 2026)
+
+Rewritten for a British firm: Garside Neve LLP, solicitors in Leeds and Otley. UK English, pounds, SRA notice in place of the US attorney advertising notice, solicitors instead of attorneys (the `/attorneys` address is unchanged), UK practice areas (no-fault divorce, Acas early conciliation, lasting powers of attorney, no win no fee), UK qualifications and postcodes, Ofcom drama phone numbers.

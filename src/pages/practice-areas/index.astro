@@ -1,13 +1,13 @@
 ---
 import Base from "../../layouts/Base.astro";
-import { practiceAreas, attorneys } from "../../data/site";
+import { site, practiceAreas, attorneys } from "../../data/site";
 ---
 
-<Base title="Practice areas" description="The areas of law Whitcombe & Vale practices, from business litigation to estate planning.">
+<Base title="Practice areas" description={`The areas of law ${site.name} covers, from commercial disputes to wills and probate.`}>
   <header class="page-head">
     <div class="wrap">
       <p class="kicker">Practice areas</p>
-      <h1>Six areas of law, each led by a partner who practices it every day</h1>
+      <h1>Six areas of law, each led by a partner who practises it every day</h1>
       <p class="lede">
         We keep our practice focused so that the lawyer you meet is the lawyer who does the work. If your matter falls
         outside these areas, we'll tell you and suggest someone who can help.

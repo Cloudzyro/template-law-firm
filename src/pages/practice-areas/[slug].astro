@@ -61,7 +61,7 @@ const related = results.items.filter((r) => r.area === area.slug);
     </article>
 
     <aside>
-      <h2 class="aside-title">Attorneys in this area</h2>
+      <h2 class="aside-title">Solicitors in this area</h2>
       <ul class="people">
         {
           people.map((p) => (
@@ -78,7 +78,7 @@ const related = results.items.filter((r) => r.area === area.slug);
         }
       </ul>
       <div class="box">
-        <p>Have a question about {area.name.toLowerCase()}? An attorney reviews every request within one business day.</p>
+        <p>Have a question about {area.name.toLowerCase()}? A solicitor reads every request within one working day.</p>
         <a class="btn btn-primary" href={`/consultation?area=${area.slug}`}>Request a consultation</a>
       </div>
     </aside>

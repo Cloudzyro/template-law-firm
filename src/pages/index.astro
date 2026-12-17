@@ -39,7 +39,7 @@ const partners = attorneys.slice(0, 4);
                   <span class="index-name">{a.name}</span>
                   <span class="leader" aria-hidden="true" />
                   <span class="index-meta">
-                    {(() => { const n = attorneys.filter((p) => p.areas.includes(a.slug)).length; return `${n} ${n === 1 ? "attorney" : "attorneys"}`; })()}
+                    {(() => { const n = attorneys.filter((p) => p.areas.includes(a.slug)).length; return `${n} ${n === 1 ? "solicitor" : "solicitors"}`; })()}
                   </span>
                 </a>
                 <p>{a.summary}</p>
@@ -73,8 +73,8 @@ const partners = attorneys.slice(0, 4);
   <section class="section">
     <div class="wrap">
       <div class="head-row">
-        <h2>The attorneys</h2>
-        <a href="/attorneys">All {attorneys.length} attorneys</a>
+        <h2>Our solicitors</h2>
+        <a href="/attorneys">All {attorneys.length} solicitors</a>
       </div>
       <ul class="people">
         {
@@ -123,14 +123,14 @@ const partners = attorneys.slice(0, 4);
       <div>
         <h2>Talk to a lawyer this week</h2>
         <p>
-          Call {site.phone} or send a short request. An attorney reviews every inquiry and replies within one business
+          Call {site.phone} or send a short request. A solicitor reads every enquiry and replies within one working
           day.
         </p>
       </div>
       <div class="cta-side">
         <a class="btn btn-light" href="/consultation">Request a consultation</a>
         <p>
-          {offices.map((o, i) => <>{i > 0 && " and "}{o.street.split(",")[0]}, {o.city}</>)}
+          {offices.map((o, i) => <>{i > 0 && " and "}{o.street}, {o.city}</>)}
         </p>
       </div>
     </div>
